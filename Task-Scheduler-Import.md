@@ -2,6 +2,8 @@
 <?xml version="1.0" encoding="UTF-16"?>
 <Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
   <RegistrationInfo>
+    <Date>2017-03-29T22:09:13.0791382</Date>
+    <Author>eTzmNcbkrng</Author>
   </RegistrationInfo>
   <Triggers>
     <BootTrigger>
@@ -10,7 +12,7 @@
   </Triggers>
   <Principals>
     <Principal id="Author">
-      <UserId>S-1-5-18</UserId>
+      <UserId>S-1-5-18</UserId>  <!-- LOCAL SYSTEM ACCOUNT, CAN BE CHANGED AFTER IMPORT -->
       <RunLevel>HighestAvailable</RunLevel>
     </Principal>
   </Principals>
@@ -36,7 +38,7 @@
   <Actions Context="Author">
     <Exec>
       <Command>Powershell.exe</Command>
-      <Arguments>-Command C:\Scripts\Backup-WTF.ps1</Arguments> <!-- MODIFY THIS LINE -->
+      <Arguments>-Command C:\Scripts\Backup-WTF.ps1</Arguments> <!-- ENTER LOCATION OF Backup-WTF.ps1 -->
     </Exec>
   </Actions>
 </Task>
