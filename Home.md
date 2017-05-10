@@ -1,0 +1,2 @@
+Backup-WTF is written such that it will compress and backup a World of Warcraft WTF folder once per day.  
+It is suggested to set it up as a Scheduled Task, this wiki contains a guide on how to do this.
