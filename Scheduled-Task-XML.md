@@ -1,4 +1,5 @@
-`<?xml version="1.0" encoding="UTF-16"?>
+```XML
+<?xml version="1.0" encoding="UTF-16"?>
 <Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
   <RegistrationInfo>
   </RegistrationInfo>
@@ -35,7 +36,7 @@
   <Actions Context="Author">
     <Exec>
       <Command>Powershell.exe</Command>
-      <Arguments>-Command C:\Scripts\Backup-WTF.ps1</Arguments>
+      <Arguments>-Command C:\Scripts\Backup-WTF.ps1</Arguments> <!-- MODIFY THIS LINE -->
     </Exec>
   </Actions>
-</Task>`
+</Task>
