@@ -1,0 +1,2 @@
+Without modification, Backup-WTF relies on a version of [7-zip](http://www.7-zip.org) relevant to the architecture of your Operating System.  
+It is assumed the 7-zip executable will be located in the default installation directory, ``C:\Program Files\7-Zip\7z.exe``.
