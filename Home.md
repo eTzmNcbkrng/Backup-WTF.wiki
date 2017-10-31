@@ -1,3 +1,3 @@
 Backup-WTF is written such that it will compress and backup a World of Warcraft WTF folder once per day.  
 It is suggested to setup Backup-WTF as a Scheduled Task.  
-The [Task Scheduler Import](https://github.com/eTzmNcbkrng/Backup-WTF/wiki/Task-Scheduler-Import) page contains the code for creating an XML file which can be imported into the Windows Task Scheduler, minor modifications to this xml may berequired for your environment.
+The [Task Scheduler Import](https://github.com/eTzmNcbkrng/Backup-WTF/wiki/Task-Scheduler-Import) page contains the code for creating an XML file which can be imported into the Windows Task Scheduler, minor modifications to this xml may be required for your environment.
